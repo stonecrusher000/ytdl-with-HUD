@@ -1,0 +1,17 @@
+# Binarios pesados: construir.py los descarga solos la primera vez
+bin/
+
+# Resultado de la construcción (el .exe se publica en "Releases", no en el repositorio)
+*.exe
+build/
+salida/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Ajustes y archivos de prueba locales
+.descargador_multimedia.json
+.descargador_musica.json
